@@ -45,3 +45,7 @@ Keterangan kolom `P`: `!` = prioritas tinggi, `=` = sedang, `v` = rendah.
 ## Kebutuhan
 
 - Python 3.10 atau lebih baru
+
+## Versi Android
+
+Pengelola Tugas juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/pengelola-tugas/releases/latest), lalu pasang berkas `pengelola-tugas-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
